@@ -354,7 +354,7 @@ nav .fas{
 }
 @media only screen and (max-width:600px){
     #header{
-        background-image: url(photos/full.png);
+        background-image: url(assets/full.png);
     }
     .header-text{
         margin-top: 100%;
@@ -418,3 +418,4 @@ nav .fas{
     margin-top: -40px;
     display: block;
 }
+
